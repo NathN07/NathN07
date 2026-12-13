@@ -1,29 +1,17 @@
-<div align="center">
+<!-- Top Animated Tech Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=160&section=header&text=niladri%40pw-ioi:~%24&fontSize=32&fontColor=38bdf8&fontAlignY=40&desc=AI%20%7C%20Systems%20%7C%20First-Principles%20Engineering&descAlignY=62&descSize=15" width="100%" />
 
-<a href="https://github.com/NathN07">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Hi+%F0%9F%91%8B%2C+I'm+Niladri;B.Tech+CSE+(AI%2FML)+%40+PW+IOI;Building+Invictus+%26+AI+Utilities;Always+learning+from+first+principles" alt="Typing SVG" />
-</a>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=%3E+initializing+neural_context_map...;%3E+compiling+invictus_proctoring_engine...;%3E+exploring+LLMs%2C+macOS+internals+%26+hardware" alt="Typing SVG" />
+</div>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=NathN07&color=0e75b6&style=flat-square)
-![GitHub followers](https://img.shields.io/github/followers/NathN07?style=flat-square&color=1f2937)
-
-</div>
-
----
-
-### ⚡ About Me
-
-- 🔭 Currently building **Invictus** & experimenting with **AI Agents & macOS utilities**
-- 🌱 Diving deep into **Python, Swift, TypeScript & System Internals**
-- 🧠 Focused on first-principles engineering & open-source contributions
-- 🎯 Exploring **GSoC** & developer communities
-
----
-
-### 🛠️ Tech & Tools
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,ts,js,swift,html,css,git,github,vscode,linux,apple" />
-</div>
+```text
+niladri@macbook-air-m5
+----------------------
+OS       : macOS / Linux / Embedded
+Focus    : Artificial Intelligence, System Internals, Open Source
+Building : Invictus (Proctoring Engine), Neural Context Map, AirTouch
+Stack    : Python • Swift • TypeScript • Java • C++ (Arduino)
+Status   : Active in open-source & GSoC prep
